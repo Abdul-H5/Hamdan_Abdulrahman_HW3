@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Dev Dashboard</title>  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/main.css">  
+</head>
+<body>
+  <header id="main-header">
+    <h1>Frontend Dev Tracker</h1>
+  </header>
+  <main>
+    
+    <!-- SECTION 1: TO DO (No checkboxes required here per instructions) -->
+    <article id="todo">
+      <h2>To Do</h2>
+      <ul class="todo">
+        <li>Research CSS Grid Layout</li>
+        <li>Download stock images</li>
+        <li>Sketch wireframes for mobile</li>
+        <li>Buy more coffee beans</li>
+        <li>Read MDN Documentation</li>
+        <li>Update portfolio site</li>  
+      </ul>
+    </article>
+
+    <!-- SECTION 2: IN PROGRESS (Needs Checkbox + Span) -->
+    <article id="inprogress">
+      <h2>In Progress</h2>
+      <ul class="inprogress">
+        <li><input type="checkbox"> <span>Styling the navigation bar</span></li>
+        <li><input type="checkbox"> <span>Debugging Flexbox issues</span></li>
+        <li><input type="checkbox"> <span>Writing README documentation</span></li>
+        <li><input type="checkbox"> <span>Watching Week 11 Tutorial</span></li>
+        <li><input type="checkbox"> <span>Optimizing images for web</span></li>
+        <li><input type="checkbox"> <span>Fixing mobile responsive layout</span></li>
+      </ul>
+    </article>
+
+    <!-- SECTION 3: DONE (Needs Checkbox + Span) -->
+     <article id="done">
+      <h2>Done</h2>
+      <ul class="done">
+        <!-- I've pre-checked a few to show off the CSS style immediately -->
+        <li><input type="checkbox" checked> <span>Installed VS Code</span></li>
+        <li><input type="checkbox" checked> <span>Created Git Repository</span></li>
+        <li><input type="checkbox" checked> <span>Linked CSS sheet</span></li>
+        <li><input type="checkbox" checked> <span>Validated HTML code</span></li>
+        <li><input type="checkbox"> <span>Submitted Week 10 Assignment</span></li>
+        <li><input type="checkbox"> <span>Setup folder structure</span></li>
+      </ul>
+    </article>
+  </main>
+</body>
+</html>
