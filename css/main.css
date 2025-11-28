@@ -1,0 +1,133 @@
+/* 1. Theme and Fonts */
+body {
+    background-color: #222; /* Fallback color */
+    /* Add background image related to work/notes */
+    background-image: url('https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?auto=format&fit=crop&q=80&w=2072');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    font-size: 16px;
+    font-family: 'Roboto', sans-serif; /* Google Font */
+    color: #fff;
+    margin: 0;
+}
+
+main {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding-top: 20px;
+}
+
+/* 2. Header ID styling */
+#main-header {
+    background-color: rgba(0, 0, 0, 0.8);
+    border-bottom: 3px solid #ff9800;
+    margin-bottom: 20px;
+}
+
+#main-header h1 {
+    text-align: center;
+    padding: 20px;
+    margin: 0;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #ff9800;
+}
+
+/* 3. Generic Article Styling */
+article {
+    width: 450px; 
+    background-color: rgba(0, 0, 0, 0.7);
+    border: 2px solid white;
+    border-radius: 10px;
+    margin: 10px 12px;
+}
+
+article > h2 {
+    color: #ddd;
+    padding: 10px 15px;
+    border-bottom: 1px solid rgba(255,255,255,0.2);
+    margin-top: 0;
+}
+
+/* Specific Article Borders */
+article:first-of-type {
+    border-color: #bbb;
+}
+
+#inprogress {
+    border-color: #ff5722;
+}
+
+#inprogress h2 {
+    color: #ff5722;
+}
+
+#done {
+    border-color: #4caf50;
+}
+
+#done h2 {
+    color: #4caf50;
+}
+
+/* List Styling */
+ul {
+    list-style-type: none;
+    padding-left: 0;
+    margin: 0;
+}
+
+ul li {
+    padding: 10px 15px;
+    font-weight: bold;
+    display: flex; /* Aligns checkbox and text */
+    align-items: center;
+    gap: 10px;
+}
+
+/* Alternating colors */
+.todo li:nth-child(odd) {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+.inprogress li:nth-child(odd) {
+    background-color: rgba(255, 87, 34, 0.2);
+}
+
+.done li:nth-child(odd) {
+    background-color: rgba(76, 175, 80, 0.2);
+}
+
+/* 4 & 5. Checkbox Interaction Logic */
+
+/* Logic for "In Progress" Items */
+/* Selects the span that comes immediately after a checked input inside .inprogress */
+.inprogress li input[type="checkbox"]:checked + span {
+    color: #ff5722; /* Orange text */
+    text-decoration: underline;
+    transition: all 0.3s ease;
+}
+
+/* Logic for "Done" Items */
+.done li input[type="checkbox"]:checked + span {
+    color: #888; /* Greyed out text */
+    text-decoration: line-through;
+    font-style: italic;
+    transition: all 0.3s ease;
+}
+
+/* 6. ::after Pseudo Selector for Graphics */
+
+/* Add a flame icon after checked "In Progress" items */
+.inprogress li input[type="checkbox"]:checked + span::after {
+    content: ' 🔥'; 
+    font-size: 1.2em;
+}
+
+/* Add a checkmark icon after checked "Done" items */
+.done li input[type="checkbox"]:checked + span::after {
+    content: ' ✅';
+    font-size: 1.2em;
+}
